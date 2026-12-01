@@ -1,0 +1,48 @@
+# Kruskal's Algorithm
+
+graph = [
+    (1, 'B', 'C'),
+    (2, 'A', 'B'),
+    (3, 'A', 'C'),
+    (4, 'B', 'D'),
+    (5, 'C', 'D')
+]
+
+parent = {}
+
+def find(node):
+    if parent[node] != node:
+        parent[node] = find(parent[node])
+    return parent[node]
+
+def union(u, v):
+    parent[find(u)] = find(v)
+
+def kruskal(graph):
+    nodes = set()
+
+    for weight, u, v in graph:
+        nodes.add(u)
+        nodes.add(v)
+
+    for node in nodes:
+        parent[node] = node
+
+    mst = []
+    total_cost = 0
+
+    graph.sort()
+
+    for weight, u, v in graph:
+        if find(u) != find(v):
+            union(u, v)
+            mst.append((u, v, weight))
+            total_cost += weight
+
+    print("Minimum Spanning Tree:")
+    for u, v, weight in mst:
+        print(u, "-", v, ":", weight)
+
+    print("Total Cost:", total_cost)
+
+kruskal(graph)
