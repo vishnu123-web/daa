@@ -117,47 +117,48 @@ Both methods successfully visited all six nodes starting from A.
 Thus, DFS and BFS graph traversal techniques were successfully implemented using Python. 
 DFS visits nodes depth-wise, while BFS visits nodes level-wise. 
 Both algorithms correctly traversed the given graph starting from node A.
+# Practical_9 – Prim's Algorithm
 
-# Practical_9
+## Summary:
 
-# Summary:
+Prim's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) of a connected, weighted graph. It starts from a selected vertex and repeatedly chooses the minimum-weight edge connecting a visited vertex to an unvisited vertex. The process continues until all vertices are included in the spanning tree. It helps to connect all vertices with the minimum possible total edge weight without forming cycles.
 
-Prim's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) of a weighted graph by selecting the minimum-weight edges without forming cycles.
+## Conclusion:
 
-# Conclusion:
-
-Thus, Prim's algorithm was successfully implemented, and the Minimum Spanning Tree with a minimum total cost of 7 was obtained.
-
----
-
-# Practical_10
-
-# Summary:
-
-Kruskal's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) by selecting edges in increasing order of their weights without forming cycles.
-
-# Conclusion:
-
-Thus, Kruskal's algorithm was successfully implemented, and the Minimum Spanning Tree with a minimum total cost of 7 was obtained.
+Thus, Prim's algorithm was successfully implemented using Python. The algorithm selected the minimum-weight edges to construct the Minimum Spanning Tree. All vertices were connected with minimum total cost without forming cycles. The obtained minimum spanning tree had a total cost of 7.
 
 ---
 
-# Practical_11
+# Practical_10 – Kruskal's Algorithm
 
-# Summary:
+## Summary:
 
-Floyd-Warshall algorithm was implemented using Python to find the shortest distances between all pairs of vertices in a weighted graph. The algorithm uses Dynamic Programming to update the distance matrix.
+Kruskal's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) of a weighted graph. It works by sorting all edges in increasing order of their weights and selecting the smallest edge first. An edge is added only if it does not form a cycle with the already selected edges. The process continues until all vertices are connected. This algorithm uses the Union-Find method to detect cycles efficiently.
 
-# Conclusion:
+## Conclusion:
 
-Thus, the Floyd-Warshall algorithm was successfully implemented, and the shortest distance matrix between all pairs of vertices was obtained.
+Thus, Kruskal's algorithm was successfully implemented using Python. The algorithm selected the edges in increasing order of their weights and avoided the formation of cycles. It successfully generated the Minimum Spanning Tree connecting all vertices. The obtained minimum spanning tree had a total cost of 7.
 
 ---
 
-# Practical_12
+# Practical_11 – Floyd-Warshall Algorithm
 
-# Summary:
-The Travelling Salesman Problem was implemented using Python to find the shortest possible route that visits every city exactly once and returns to the starting city.
+## Summary:
 
-# Conclusion:
-Thus, the Travelling Salesman Problem was successfully implemented, and the minimum travel cost of 80 was obtained.
+The Floyd-Warshall algorithm was implemented using Python to find the shortest distances between all pairs of vertices in a weighted graph. It is a Dynamic Programming algorithm that uses a distance matrix to store the shortest paths. It checks whether a shorter path exists through an intermediate vertex and updates the distance matrix accordingly. The algorithm repeats this process for all vertices to obtain the final shortest distance matrix.
+
+## Conclusion:
+
+Thus, the Floyd-Warshall algorithm was successfully implemented using Python. The algorithm calculated the shortest distances between every pair of vertices in the graph. By using Dynamic Programming, it updated the distance matrix through intermediate vertices. Finally, the shortest distance matrix was obtained successfully.
+
+---
+
+# Practical_12 – Travelling Salesman Problem
+
+## Summary:
+
+The Travelling Salesman Problem (TSP) was implemented using Python to find the minimum-cost route for visiting a given set of cities. The objective is to visit every city exactly once and return to the starting city. The program uses permutations to generate different possible routes and calculates the total travel cost of each route. Finally, it selects the route with the minimum total cost.
+
+## Conclusion:
+
+Thus, the Travelling Salesman Problem was successfully implemented using Python. The program generated different possible routes and calculated their total travel costs. It identified the shortest possible route that visits every city exactly once and returns to the starting city. The minimum travel cost obtained was 80.
