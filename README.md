@@ -104,6 +104,8 @@ finds the minimum number of scalar multiplications required to multiply a sequen
 By solving smaller subproblems and storing their results in a DP table, 
 The algorithm avoids repeated calculations and provides an efficient solution with O(n³) time complexity.
 
+# Practical_8
+
 # Summary:
 
 DFS and BFS algorithms were implemented using Python to traverse a graph represented by an adjacency list. 
