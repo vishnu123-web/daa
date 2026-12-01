@@ -103,3 +103,16 @@ The Matrix Chain Multiplication problem using Dynamic Programming successfully.
 finds the minimum number of scalar multiplications required to multiply a sequence of matrices.
 By solving smaller subproblems and storing their results in a DP table, 
 The algorithm avoids repeated calculations and provides an efficient solution with O(n³) time complexity.
+
+# Summary:
+
+DFS and BFS algorithms were implemented using Python to traverse a graph represented by an adjacency list. 
+DFS uses recursion to visit nodes deeply, while BFS uses a queue to visit nodes level by level.
+Both methods successfully visited all six nodes starting from A.
+
+# Conclusion:
+
+Thus, DFS and BFS graph traversal techniques were successfully implemented using Python. 
+DFS visits nodes depth-wise, while BFS visits nodes level-wise. 
+Both algorithms correctly traversed the given graph starting from node A.
+
