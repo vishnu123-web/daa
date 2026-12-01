@@ -118,3 +118,46 @@ Thus, DFS and BFS graph traversal techniques were successfully implemented using
 DFS visits nodes depth-wise, while BFS visits nodes level-wise. 
 Both algorithms correctly traversed the given graph starting from node A.
 
+# Practical_9
+
+# Summary:
+
+Prim's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) of a weighted graph by selecting the minimum-weight edges without forming cycles.
+
+# Conclusion:
+
+Thus, Prim's algorithm was successfully implemented, and the Minimum Spanning Tree with a minimum total cost of 7 was obtained.
+
+---
+
+# Practical_10
+
+# Summary:
+
+Kruskal's algorithm was implemented using Python to find the Minimum Spanning Tree (MST) by selecting edges in increasing order of their weights without forming cycles.
+
+# Conclusion:
+
+Thus, Kruskal's algorithm was successfully implemented, and the Minimum Spanning Tree with a minimum total cost of 7 was obtained.
+
+---
+
+# Practical_11
+
+# Summary:
+
+Floyd-Warshall algorithm was implemented using Python to find the shortest distances between all pairs of vertices in a weighted graph. The algorithm uses Dynamic Programming to update the distance matrix.
+
+# Conclusion:
+
+Thus, the Floyd-Warshall algorithm was successfully implemented, and the shortest distance matrix between all pairs of vertices was obtained.
+
+---
+
+# Practical_12
+
+# Summary:
+The Travelling Salesman Problem was implemented using Python to find the shortest possible route that visits every city exactly once and returns to the starting city.
+
+# Conclusion:
+Thus, the Travelling Salesman Problem was successfully implemented, and the minimum travel cost of 80 was obtained.
