@@ -1,0 +1,37 @@
+# Prim's Algorithm
+
+graph = {
+    'A': {'B': 2, 'C': 3},
+    'B': {'A': 2, 'C': 1, 'D': 4},
+    'C': {'A': 3, 'B': 1, 'D': 5},
+    'D': {'B': 4, 'C': 5}
+}
+
+def prim(graph, start):
+    visited = {start}
+    mst = []
+    total_cost = 0
+
+    while len(visited) < len(graph):
+        min_edge = None
+        min_weight = float('inf')
+
+        for node in visited:
+            for neighbour, weight in graph[node].items():
+                if neighbour not in visited and weight < min_weight:
+                    min_weight = weight
+                    min_edge = (node, neighbour)
+
+        u, v = min_edge
+        visited.add(v)
+        mst.append((u, v, min_weight))
+        total_cost += min_weight
+
+    print("Minimum Spanning Tree:")
+    for u, v, weight in mst:
+        print(u, "-", v, ":", weight)
+
+    print("Total Cost:", total_cost)
+
+
+prim(graph, 'A')
